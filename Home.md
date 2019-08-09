@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+**Aids for installation, configuration, troubleshooting, etc.**
