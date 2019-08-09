@@ -12,6 +12,8 @@ Try:
 wget http://italiangrid.github.io/voms/repo/voms_sl6.repo -O /etc/yum.repos.d/voms_sl6.repo
 ```
 
+This is an SL 6 build, but it seems to work on SL 7 ...
+
 ## Setup
 
 1. install rpm for client
