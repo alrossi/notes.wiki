@@ -1,5 +1,7 @@
 ## Fermilab Linux client
 
+`/etc/ssh/ssh_config`
+
 ```
 Last login: Thu Aug  8 14:49:38 on ttys000
 mac-129707:~ arossi$ kinit
@@ -84,6 +86,9 @@ ssh_config  sshd_config         ssh_host_ecdsa_key   ssh_host_ed25519_key    ssh
 ```
 
 ## Fermilab Linux server
+
+`/etc/ssh/sshd_config`
+
 ```
 #       $OpenBSD: sshd_config,v 1.100 2016/08/15 12:32:04 naddy Exp $
 
