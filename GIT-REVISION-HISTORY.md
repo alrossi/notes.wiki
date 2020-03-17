@@ -1,0 +1,3 @@
+```
+git log origin/6.0..origin/6.1 --no-merges --format='[%h](https://github.com/dcache/dcache/commit/%H)%n:   %s%n'
+```
