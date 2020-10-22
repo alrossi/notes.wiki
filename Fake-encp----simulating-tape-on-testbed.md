@@ -51,7 +51,7 @@ stage-link
  readPref  : 0
  cachePref : 10
  writePref : 0
- p2pPref   : 10
+ p2pPref   : -1 
  section   : stage
  linkGroup : None
  UGroups :
