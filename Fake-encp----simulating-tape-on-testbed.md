@@ -9,6 +9,8 @@
 
 ## Simulating staging of resilient files to a non-resilient pool-group
 
+We set p2p=-1 (= 0) on the stage pool to prevent replica copies from being sent there.
+
 ```
 UNIT
 
