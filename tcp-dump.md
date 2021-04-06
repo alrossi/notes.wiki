@@ -4,4 +4,5 @@ https://danielmiessler.com/study/tcpdump/
 
 
 
-[[https://github.com/alrossi/notes/tcpdump-cheat-sheet.jpg|alt=tcpdump cheat sheet]]
+[[https://github.com/alrossi/notes/blob/master/tcpdump-cheat-sheet.jpg|alt=tcpdump cheat sheet]]
+
