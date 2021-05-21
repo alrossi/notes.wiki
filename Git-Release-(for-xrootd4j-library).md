@@ -1,0 +1,29 @@
+
+```
+mvn clean deploy 
+mvn --batch-mode release:prepare -DdevelopmentVersion=4.0.7-SNAPSHOT
+```
+it will say
+```
+[INFO] xrootd4j parent .................................... SUCCESS [01:14 min]
+[INFO] xrootd4j core protocol ............................. SKIPPED
+[INFO] xrootd4j standalone data server .................... SKIPPED
+[INFO] xrootd4j UNIX authentication plugin ................ SKIPPED
+[INFO] xrootd4j GSI authentication plugin ................. SKIPPED
+[INFO] xrootd4j authorization and mapping plugin archetype  SKIPPED
+[INFO] xrootd4j channel handler plugin archetype .......... SKIPPED
+```
+SKIPPED can be ignored
+```
+git push origin release/4.0 v4.0.6
+mvn -Darguments="-Dmaven.javadoc.failOnError=false" release:perform
+git push origin master release/4.1
+```
+
+.m2/settings.xml for the login to nexus
+changelog command enabled for git
+
+to branch:
+```
+mvn release:branch -DbranchName=1.0 -DdevelopmentVersion=1.1-SNAPSHOT
+```
