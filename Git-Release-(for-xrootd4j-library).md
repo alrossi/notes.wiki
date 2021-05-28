@@ -17,13 +17,13 @@ SKIPPED can be ignored
 ```
 git push origin release/4.0 v4.0.6
 mvn -Darguments="-Dmaven.javadoc.failOnError=false" release:perform
+```
+to branch from master:
+
+```
+mvn release:branch -DbranchName=1.0 -DdevelopmentVersion=1.1-SNAPSHOT
 git push origin master release/4.1
 ```
 
 .m2/settings.xml for the login to nexus
 changelog command enabled for git
-
-to branch:
-```
-mvn release:branch -DbranchName=1.0 -DdevelopmentVersion=1.1-SNAPSHOT
-```
