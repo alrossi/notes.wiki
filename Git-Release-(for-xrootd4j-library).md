@@ -1,3 +1,4 @@
+check out the branch (in this example, 4.0):
 
 ```
 mvn clean deploy 
