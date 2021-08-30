@@ -1,5 +1,7 @@
 check out the branch (in this example, 4.0):
 
+prepare the next snapshot version
+
 ```
 mvn clean deploy 
 mvn --batch-mode release:prepare -DdevelopmentVersion=4.0.7-SNAPSHOT
@@ -15,6 +17,9 @@ it will say
 [INFO] xrootd4j channel handler plugin archetype .......... SKIPPED
 ```
 SKIPPED can be ignored
+
+create the current version
+
 ```
 git push origin release/4.0 v4.0.6
 mvn -Darguments="-Dmaven.javadoc.failOnError=false" release:perform
