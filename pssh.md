@@ -8,5 +8,5 @@ pssh -l root -h  pool_list.txt -i --inline-stdout -O ConnectTimeout=5 -O StrictH
 (with the pool_list extraction from the access logs, you can do this go the distribution of the error):
 
 ```
-grep 'dcache-log' uuid.log | cut -d ' ' -f1 | cut -d '.' -f1 | uniq -c | sort
+grep 'dcache-log' uuid.log | cut -d '.' -f1 | uniq -c | sort
 ```
