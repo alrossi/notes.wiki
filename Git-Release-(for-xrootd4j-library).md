@@ -33,3 +33,27 @@ git push origin master release/4.1
 
 .m2/settings.xml for the login to nexus
 changelog command enabled for git
+
+
+## DCacheView
+
+Needs to be fixed in order to push the release to `nexus`.  
+
+To remediate, create
+
+```
+touch release.properties
+```
+
+in home directory, then add
+
+```
+scm.url=scm:git:https://github.com/dCache/dcache-view.git
+scm.tag=v[...]
+```
+
+Then this should work:
+
+```
+mvn -Darguments="-Dmaven.javadoc.failOnError=false" release:perform
+```
