@@ -35,6 +35,13 @@ git push origin master release/4.1
 changelog command enabled for git
 
 
+### Delete a tag locally
+
+```
+git tag -d tagname
+```
+
+
 ## DCacheView
 
 Needs to be fixed in order to push the release to `nexus`.  
