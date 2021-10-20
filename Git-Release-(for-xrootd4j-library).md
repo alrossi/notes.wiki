@@ -37,6 +37,8 @@ changelog command enabled for git
 
 ### Delete a tag locally
 
+Only do this when the tag has not been pushed upstream.
+
 ```
 git tag -d tagname
 ```
