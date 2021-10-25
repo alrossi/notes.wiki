@@ -28,7 +28,7 @@ to branch from master:
 
 ```
 mvn release:branch -DbranchName=1.0 -DdevelopmentVersion=1.1-SNAPSHOT
-git push origin master release/4.1
+git push origin master 4.1
 ```
 
 .m2/settings.xml for the login to nexus
