@@ -21,7 +21,7 @@ SKIPPED can be ignored
 create the current version
 
 ```
-git push origin release/4.0 v4.0.6
+git push origin 4.0 v4.0.6
 mvn -Darguments="-Dmaven.javadoc.failOnError=false" release:perform
 ```
 to branch from master:
