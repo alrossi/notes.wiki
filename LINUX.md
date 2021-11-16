@@ -1,3 +1,5 @@
+# DEVEL TOOLS
+
 ## NEEDED, for example, in order to build xrootd
 
 ### To install all compilers, etc.
@@ -12,3 +14,6 @@
 
 `yum install openssl-devel-*`
 
+# CORE INFO
+
+`cat /proc/cpuinfo`
