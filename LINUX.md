@@ -4,7 +4,7 @@
 
 ### To install all compilers, etc.
 
-`yum group install "Development Tools"`
+see https://www.softwarecollections.org/en/scls/rhscl/devtoolset-7/
 
 ### To install ZLIB for development
 
