@@ -12,6 +12,7 @@ $ sudo yum install devtoolset-7
 $ scl enable devtoolset-7 bash
 ```
 
+**NOTE that scl should already be installed on fndcatemp1.**
 
 ```
 2.3 Build steps
