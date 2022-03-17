@@ -11,3 +11,28 @@ $ sudo yum install devtoolset-7
 # 3. Start using software collections:
 $ scl enable devtoolset-7 bash
 ```
+
+
+```
+2.3 Build steps
+
+  * on RHEL7 only: scl enable devtoolset-7 /bin/bash
+
+  * Create an empty build directory:
+
+    mkdir build
+    cd build
+
+  * Generate the build system files using cmake, ie:
+
+    cmake /path/to/the/xrootd/source -DCMAKE_INSTALL_PREFIX=/opt/xrootd \
+                                     -DENABLE_PERL=FALSE
+
+  * Build the source:
+
+    make
+
+  * Install the source:
+
+    make install
+```
