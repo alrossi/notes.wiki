@@ -25,8 +25,7 @@ $ scl enable devtoolset-7 bash
 
   * Generate the build system files using cmake, ie:
 
-    cmake /path/to/the/xrootd/source -DCMAKE_INSTALL_PREFIX=/opt/xrootd \
-                                     -DENABLE_PERL=FALSE
+    cmake .. -DCMAKE_INSTALL_PREFIX=/opt/xrootd/v5.x -DENABLE_PERL=FALSE
 
   * Build the source:
 
