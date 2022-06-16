@@ -88,7 +88,7 @@ it will install all the build-time dependencies for the project.
 
 ```
 yum whatprovides voms-proxy-init
-yum install voms-clients
+yum install --disableexcludes=all voms-clients
 ```
 
 on stkendca06a:
