@@ -1,8 +1,5 @@
 ## JAVA 
 
-1.  from openJDK oracle RE
-11.0.8 is what is needed
-
 ```
 yum install --disableexcludes=all java-11-openjdk.x86_64 (or similar)  
 ```
