@@ -4,17 +4,10 @@
 11.0.8 is what is needed
 
 ```
-root@fndcatemp2 ~]# mkdir /opt/java
-[root@fndcatemp2 ~]# mv openjdk-* /opt/java
-root@fndcatemp2 java]# ls
-openjdk-11+28_linux-x64_bin.tar.gz  openjdk-8u41-b04-linux-x64-14_jan_2020.tar.gz
-tar zxfv openjdk-8u41-b04-linux-x64-14_jan_2020.tar.gz 
-mv java-se-8u41-ri jdk-8
-tar zxfv openjdk-11+28_linux-x64_bin.tar.gz <<<<<<<<<<<<<<<<<<< this is not good.
-11.0.8 is what is needed
-ln -s jdk-11 latest (later, alias this)
-export JAVA_HOME=/opt/java/latest
+yum install --disableexcludes=all java-11-openjdk.x86_64 (or similar)  
 ```
+
+should be in the slf-fastbugs.repo
 
 ## MAVEN
 
