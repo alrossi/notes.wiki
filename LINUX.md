@@ -17,3 +17,8 @@ see https://www.softwarecollections.org/en/scls/rhscl/devtoolset-7/
 # CORE INFO
 
 `cat /proc/cpuinfo`
+
+
+# CLEAR FILE CACHES
+
+`sync; echo 3 > /proc/sys/vm/drop_caches`
