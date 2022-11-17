@@ -23,6 +23,6 @@ see https://www.softwarecollections.org/en/scls/rhscl/devtoolset-7/
 
 `sync; echo 3 > /proc/sys/vm/drop_caches`
 
-# CF.
+cf.
 
 `sysctl -w vm.drop_caches=3 `
