@@ -16,3 +16,8 @@ Drop caches:
 ```
 sysctl -w vm.drop_caches=3 
 ```
+
+
+### Useful metaqueries
+
+https://gist.github.com/rgreenjr/3637525
