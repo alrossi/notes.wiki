@@ -8,3 +8,5 @@ to print token:
 ```
 httokendecode
 ```
+
+(Use yum install on fndcatemp1 to install it locally.)
