@@ -8,3 +8,10 @@ Actually, this works better:
 ```
 git log --reverse --no-merges --format='    * [%h] %s' origin/8.2..origin/9.0
 ```
+
+
+for one-line commits, e.g.
+
+```
+git log --pretty=oneline --author=arossi | grep xroot
+```
