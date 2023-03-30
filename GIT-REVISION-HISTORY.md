@@ -15,3 +15,9 @@ for one-line commits, e.g.
 ```
 git log --pretty=oneline --author=arossi | grep xroot
 ```
+
+for whether a commit is in a branch:
+
+```
+git branch -r --contains f499320aed5f9294ed5f
+```
